@@ -1,0 +1,6 @@
+{
+  "name": "EVEN",
+  "description": "An automatic study and activity agenda that parses AI programs into structured, scheduled tasks and guides you to completion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
